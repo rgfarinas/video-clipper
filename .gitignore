@@ -1,0 +1,11 @@
+.env
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+transcript.txt
+*_clips/
+__pycache__/
+*.pyc
+.DS_Store
