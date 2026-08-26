@@ -8,6 +8,8 @@ Usage:
     python clipper.py <video> --out ~/Desktop/my_clips
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os
