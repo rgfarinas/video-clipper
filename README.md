@@ -70,6 +70,22 @@ whisper video.mp4 --output_format txt --language es
 
 This generates a timestamped `video.txt` that clipper.py will pick up automatically.
 
+## Two-speaker crop: how segments work
+
+In two-speaker mode the crop follows who is on screen at each moment in the clip:
+
+- `left` — crop locked on the left speaker
+- `right` — crop locked on the right speaker
+- `center` — centered crop, used for b-roll or when no speaker is visible
+
+Claude reads the transcript and suggests segments automatically. You confirm or override them before the clip is cut. The crop cuts hard between positions (no pan).
+
+Example segment string if you need to override:
+```
+0 left, 6 right, 28 center, 33 right
+```
+Meaning: starts on left speaker, cuts to right at 6s, cuts to center at 28s, cuts back to right at 33s.
+
 ## Two-speaker crop: finding X values
 
 Run this to get the video resolution:
